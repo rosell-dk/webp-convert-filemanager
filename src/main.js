@@ -3,8 +3,6 @@ import WCFM from './WCFM.vue'
 import './index.css'
 import './tables.css'
 import 'floating-vue/dist/style.css'
-import optionsSchema from './options-schema.js'
-import optionsUI from './options-ui.js'
 import converterOptions from './options.js'
 import FloatingVue from 'floating-vue'
 import VueZoomer from 'vue-zoomer'
@@ -137,8 +135,6 @@ if (!window["wcfmoptions"]) {
             {id: 'gd', name: 'gd'},
           ],*/
           //options: convertOptions,
-          //optionsSchema: optionsSchema,
-          //optionsUI: optionsUI,
 
           /*supportedStandardOptions: {
             encoding: ['cwebp', 'vips', 'imagick', 'gmagick', 'imagemagick', 'graphicsmagick', 'ffmpeg', 'wpc'],

@@ -31,6 +31,7 @@ pnpm dev                       # dev server with the built-in mock backend
 pnpm build                     # production build into dist/
 pnpm build:relative            # same, with ./ asset paths for embedding
 pnpm preview                   # serve dist/ locally
+pnpm options:update <autoload>  # regenerate src/options.js from webp-convert
 ```
 
 There is no lint or test script yet. `pnpm build` is the compile check; do not claim a
@@ -134,6 +135,10 @@ Data flow:
   PNG override form. `AutoUI.vue`/`AutoComponent.vue` render each `ui.component`, and
   `@rosell/js-expression` evaluates `ui.display` expressions against the `general` and
   `png` global contexts.
+- `src/options.js` is a development fixture only, generated from
+  `WebPConvert::getConverterOptionDefinitions()` by `scripts/generate-options.php`
+  (`pnpm options:update <path-to-webp-convert-autoload.php>`). Do not hand-edit it. The
+  production UI gets the same definitions from the backend at runtime.
 
 Keep these invariants:
 
@@ -157,10 +162,10 @@ postcss.config.js             PostCSS nesting config (ESM)
 src/
   main.js                     App bootstrap, plugin registration, dev mock
   WCFM.vue                    Root layout and selection state
-  options.js                  Option definitions returned by the mock backend
-  options-schema.js           Legacy option schema data
-  options-ui.js               Byte-identical duplicate of options-schema.js
-  options-schema2.js          Older option schema experiment
+  options.js                  Generated dev fixture of webp-convert option definitions
+  options-schema.js           Legacy option schema data (no longer imported)
+  options-ui.js               Byte-identical duplicate of options-schema.js (no longer imported)
+  options-schema2.js          Older option schema experiment (no longer imported)
   autoui/                     Schema/UI-driven form renderer
   classes/                    Poster (backend bridge), SimpleMarkdown
   components/                 File tree/properties, conversion options, standard widgets

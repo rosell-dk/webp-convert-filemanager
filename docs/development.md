@@ -65,6 +65,40 @@ Preview the production build locally:
 pnpm preview
 ```
 
+## Regenerating option definitions
+
+`src/options.js` is a snapshot of webp-convert's option definitions. It is only used by
+the development mock in `src/main.js`; in production the `conversion-settings` poster
+action returns live definitions from the backend (see [usage.md](usage.md)).
+
+The source of truth is:
+
+```php
+WebPConvert\WebPConvert::getConverterOptionDefinitions()
+```
+
+Regenerate the snapshot from a webp-convert checkout that has `vendor/autoload.php`:
+
+```bash
+php scripts/generate-options.php C:/code/php-libraries/webp-convert/vendor/autoload.php
+
+# equivalent, through the package script:
+pnpm options:update C:/code/php-libraries/webp-convert/vendor/autoload.php
+```
+
+Or set `WEBP_CONVERT_AUTOLOAD` instead of passing the path. PHP is only needed for this
+maintenance task, not for building or running the frontend.
+
+Some generated values depend on the machine running the generator (for example the
+precompiled cwebp binary list follows the current OS, and `unsupportedBy` follows loaded
+extensions). That is acceptable for a development fixture, but expect those lines to
+change if you regenerate on a different platform.
+
+`src/options-ui.js` and `src/options-schema.js` are legacy, byte-identical snapshots that
+are no longer imported. There is no build step for them; they were pasted by hand. Do not
+regenerate them - if you need UI metadata, it already lives in the `ui` key of the option
+definitions. Prefer deleting both files over reviving them.
+
 ## Test-run checklist
 
 There is no automated test suite yet. The minimum check before handing off a change is:

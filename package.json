@@ -9,7 +9,8 @@
     "dev": "vite",
     "build": "vite build",
     "build:relative": "vite build --base=./",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "options:update": "php scripts/generate-options.php"
   },
   "dependencies": {
     "@rosell/js-expression": "^0.3.1",
