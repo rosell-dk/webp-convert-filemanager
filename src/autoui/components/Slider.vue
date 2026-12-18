@@ -1,7 +1,7 @@
 <template>
   <div class="slider">
     <VueSlider
-      v-model="modelValue"
+      :model-value="modelValue"
       @update:model-value="onLocalChange"
       :min="schema.minimum"
       :max="schema.maximum"
@@ -24,8 +24,8 @@ export default {
   },
   emits: ['update:modelValue'],
   methods: {
-    onLocalChange() {
-      this.$emit('update:modelValue', this.modelValue);
+    onLocalChange(value) {
+      this.$emit('update:modelValue', value);
     },
   },
   mounted() {

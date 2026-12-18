@@ -8,7 +8,7 @@
     <p>
       To open a folder, click the "+" sign next to the folder name or double click the folder name
     </p>
-    <p>
+    <div>
       <h4>Whats new?</h4>
       <ul>
         <li>
@@ -19,11 +19,13 @@
           There are a couple of additional conversion settings that you don't find in WebP Express settings.
         </li>
       </ul>
-    </p>
-    <p>
+    </div>
+    <div>
       <h4>Whats planned ahead?</h4>
-      I have plenty of ideas, but no planned priority.
-      Ideas:
+      <p>
+        I have plenty of ideas, but no planned priority.
+        Ideas:
+      </p>
       <ul>
         <li>Trigger bulk conversion on folders / mark for background conversion</li>
         <li>Stats on folders</li>
@@ -31,8 +33,10 @@
         <li>Interface to allow adjusting quality on a conversion quickly and compare directly</li>
         <li>Compare converters side-by-side (visual quality, result size, conversion time)</li>
       </ul>
-      To support development, you can <a href="https://ko-fi.com/rosell" target="_blank">buy me a cup of coffee</a>
-    </p>
+      <p>
+        To support development, you can <a href="https://ko-fi.com/rosell" target="_blank">buy me a cup of coffee</a>
+      </p>
+    </div>
 
   </div>
 </template>

@@ -1,6 +1,6 @@
 <template>
   <VueMultiselect
-    v-model="modelValue"
+    :model-value="modelValue"
     :options="options"
     :multiple="false"
     :close-on-select="true"
@@ -33,8 +33,8 @@ export default {
     updateLocalModel(modelValue) {
       //this.modelValue = modelValue;
     },
-    onLocalChange() {
-      this.$emit('update:modelValue', this.modelValue);
+    onLocalChange(value) {
+      this.$emit('update:modelValue', value);
     },
   },
   computed: {

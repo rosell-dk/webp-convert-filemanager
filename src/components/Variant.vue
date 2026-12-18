@@ -9,12 +9,15 @@
         ref="theport"
         :src="imageUrl"
         :height="height"
-        v-model:zoom="zoom"
+        :zoom="zoom"
         :scaleZoomRatio="scaleZoomRatio"
-        v-model:translateX="translateX"
-        v-model:translateY="translateY"
+        :translateX="translateX"
+        :translateY="translateY"
         @load="onLoad"
         @resize="this.$emit('resize')"
+        @update:zoom="$emit('update:zoom', $event)"
+        @update:translateX="$emit('update:translateX', $event)"
+        @update:translateY="$emit('update:translateY', $event)"
       />
       <!--
       <div class="footer">

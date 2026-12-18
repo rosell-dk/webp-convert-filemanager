@@ -2,11 +2,11 @@ import { createApp } from 'vue'
 import WCFM from './WCFM.vue'
 import './index.css'
 import './tables.css'
-import 'v-tooltip/dist/v-tooltip.css'
+import 'floating-vue/dist/style.css'
 import optionsSchema from './options-schema.js'
 import optionsUI from './options-ui.js'
 import converterOptions from './options.js'
-import VTooltip from 'v-tooltip'
+import FloatingVue from 'floating-vue'
 import VueZoomer from 'vue-zoomer'
 
 //import './play.js'
@@ -33,7 +33,7 @@ import VueZoomer from 'vue-zoomer'
 //VTooltip.options.defaultHtml = true;
 const wcfm = createApp(WCFM);
 wcfm.use(VueZoomer);
-wcfm.use(VTooltip, {
+wcfm.use(FloatingVue, {
   defaultHtml: false,
 });
 
@@ -168,12 +168,12 @@ if (!window["wcfmoptions"]) {
             var response = {
               original: {
                 size: 100,
-                url: 'http://localhost:3000/src/assets/200x100.jpg',
+                url: '/src/assets/200x100.jpg',
                 mime2: 'image/jpeg'
               },
               converted: {
                 size: 70,
-                url: 'http://localhost:3000/src/assets/200x100.jpg',
+                url: '/src/assets/200x100.jpg',
                 mime: 'image/webp'
               },
               log: 'blah blah blah\n\rand *more* blah'
@@ -182,7 +182,7 @@ if (!window["wcfmoptions"]) {
             var response = {
               original: {
                 size: 100,
-                url: 'http://localhost:3000/src/assets/dummy2.jpg',
+                url: '/src/assets/dummy2.jpg',
                 mime: 'image/jpeg'
               },
               log: 'blah blah *blah*'
@@ -192,12 +192,12 @@ if (!window["wcfmoptions"]) {
             var response = {
               original: {
                 size: 100,
-                url: 'http://localhost:3000/src/assets/dummy.jpg',
+                url: '/src/assets/dummy.jpg',
                 mime: 'image/jpeg'
               },
               converted: {
                 size: 70,
-                url: 'http://localhost:3000/src/assets/dummy.jpg',
+                url: '/src/assets/dummy.jpg',
                 mime: 'image/webp'
               },
               log: 'blah blah *blah*'

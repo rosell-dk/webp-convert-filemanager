@@ -1,5 +1,5 @@
-Start dev server: `npm run dev`
-Build: `npm run build`
+Start dev server: `pnpm dev`
+Build: `pnpm build`
 
 Main guide: https://v3.vuejs.org/guide/template-syntax.html#interpolations
 
@@ -34,8 +34,7 @@ https://github.com/yansern/vue-multipane - demo: https://yansern.github.io/vue-m
 https://github.com/antoniandre/splitpanes
 
 # PostCSS
-npm install postcss-nesting --save-dev
-npm install postcss-cli --save-dev
+pnpm add -D postcss-nesting
 
 # Vuex ?
 https://dev.to/blacksonic/you-might-not-need-vuex-with-vue-3-52e4

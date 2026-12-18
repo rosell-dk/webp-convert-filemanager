@@ -1,0 +1,12 @@
+minimumReleaseAgeExclude:
+  - '@vitejs/plugin-vue@6.1.2'
+  - '@vue/compiler-core@3.5.48'
+  - '@vue/compiler-dom@3.5.48'
+  - '@vue/compiler-sfc@3.5.48'
+  - '@vue/compiler-ssr@3.5.48'
+  - '@vue/reactivity@3.5.48'
+  - '@vue/runtime-core@3.5.48'
+  - '@vue/runtime-dom@3.5.48'
+  - '@vue/server-renderer@3.5.48'
+  - '@vue/shared@3.5.48'
+  - vue@3.5.48

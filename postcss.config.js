@@ -1,7 +1,7 @@
-const postcssNesting = require('postcss-nesting');
+import postcssNesting from 'postcss-nesting'
 
-module.exports = {
+export default {
   plugins: [
-    postcssNesting(/* pluginOptions */)
+    postcssNesting()
   ]
 }
