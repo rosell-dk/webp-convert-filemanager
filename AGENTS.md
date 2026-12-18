@@ -163,9 +163,6 @@ src/
   main.js                     App bootstrap, plugin registration, dev mock
   WCFM.vue                    Root layout and selection state
   options.js                  Generated dev fixture of webp-convert option definitions
-  options-schema.js           Legacy option schema data (no longer imported)
-  options-ui.js               Byte-identical duplicate of options-schema.js (no longer imported)
-  options-schema2.js          Older option schema experiment (no longer imported)
   autoui/                     Schema/UI-driven form renderer
   classes/                    Poster (backend bridge), SimpleMarkdown
   components/                 File tree/properties, conversion options, standard widgets
